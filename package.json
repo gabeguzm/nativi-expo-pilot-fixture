@@ -1,17 +1,16 @@
 {
-  "name": "nativi-expo-pilot-fixture",
+  "name": "field-inspection",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build"
+    "dev": "vite"
   },
   "dependencies": {
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "react-router-dom": "7.10.1"
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "wouter": "^3.9.0"
   },
   "devDependencies": {
-    "vite": "7.3.2"
+    "vite": "^7.0.0"
   }
 }
