@@ -1,0 +1,1 @@
+import {Link} from 'wouter';import {useGreeting} from './greeting';export default function Home(){const name=useGreeting();return <main><h1>Hello {name}</h1><Link href='/about'>About</Link></main>;}

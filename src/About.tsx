@@ -1,0 +1,1 @@
+import {useGreeting} from './greeting';export default function About(){return <main><h1>About {useGreeting()}</h1></main>;}

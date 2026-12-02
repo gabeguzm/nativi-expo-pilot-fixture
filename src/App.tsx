@@ -1,1 +1,1 @@
-import {Route,Routes} from 'react-router-dom';import Counter from './Counter';export default ()=> <Routes><Route path='/' element={<Counter/>}/></Routes>;
+import {Route,Switch} from 'wouter';import Layout from './Layout';import Home from './Home';import About from './About';export default function App(){return <Layout><Switch><Route path='/' component={Home}/><Route path='/about' component={About}/></Switch></Layout>;}
